@@ -1,5 +1,5 @@
 
-<!DOCTYPE html>
+<form method="POST" action="/login">
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -89,7 +89,7 @@
 
     <form>
         <label>User Role</label>
-        <select required>
+        <select name="role" required>
             <option value="">Select Role</option>
             <option>Admin</option>
             <option>HOD</option>
@@ -98,10 +98,10 @@
         </select>
 
         <label>Username</label>
-        <input type="text" placeholder="Enter username" required>
+        <input type="text" name="username" placeholder="Enter username" required>
 
         <label>Password</label>
-        <input type="password" placeholder="Enter password" required>
+        <input type="password" name="password" placeholder="Enter password" required>
 
         <button type="submit">Login</button>
     </form>
